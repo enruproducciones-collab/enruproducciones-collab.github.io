@@ -108,13 +108,6 @@
       [844, 1500, 'Dos copas y una tabla de quesos frente al cartel de Maridaje'],
       [844, 1500, 'El local, con la vitrina de quesos y la pared de vinos'],
       [844, 1500, 'Copa de vino tinto junto a una tabla con quesos y dátiles'] ] },
-    { id: 'cafe', nombre: 'Café', credito: 'Fotos de Enrulados', autor: 'Enrulados', en: 'tiras-gastro', fotos: [
-      [994, 1500, 'Café con un dibujo en la espuma y una medialuna adelante'],
-      [1500, 994, 'Café con un dibujo en la espuma y medialuna, desde arriba'],
-      [994, 1500, 'Dibujo en la espuma del café, de cerca'],
-      [1500, 994, 'Café, medialuna y una cámara sobre una tela rayada'],
-      [994, 1500, 'Café y medialuna sobre una servilleta'],
-      [994, 1500, 'Café con palitos de madera y funda de cartón'] ] },
     { id: 'hamburfest-gastro', nombre: 'Hamburfest', credito: 'Fotos de Enrulados', autor: 'Enrulados', en: 'tiras-gastro', fotos: [
       [1400, 1050, 'Hamburguesa con lechuga y tomate junto a papas fritas'],
       [1400, 1050, 'Conos de papas fritas en el mostrador de un food truck'],
@@ -123,7 +116,14 @@
       [1400, 1050, 'Dos conos de papas fritas con kétchup'],
       [1400, 1050, 'Food truck de comida en el festival'],
       [1400, 1050, 'El camión de cerveza y los food trucks'],
-      [1400, 1050, 'Food truck Kansas con sus platos en el mostrador'] ] }
+      [1400, 1050, 'Food truck Kansas con sus platos en el mostrador'] ] },
+    { id: 'cafe', nombre: 'Café', credito: 'Fotos de Enrulados', autor: 'Enrulados', en: 'tiras-gastro', fotos: [
+      [994, 1500, 'Café con un dibujo en la espuma y una medialuna adelante'],
+      [1500, 994, 'Café con un dibujo en la espuma y medialuna, desde arriba'],
+      [994, 1500, 'Dibujo en la espuma del café, de cerca'],
+      [1500, 994, 'Café, medialuna y una cámara sobre una tela rayada'],
+      [994, 1500, 'Café y medialuna sobre una servilleta'],
+      [994, 1500, 'Café con palitos de madera y funda de cartón'] ] }
   ];
 
   // cosas: los íconos que muestra la tarjeta
